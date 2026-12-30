@@ -10,7 +10,7 @@ const PROFILE_LINKS = {
   tiktok:    "https://www.tiktok.com/@eldod_store_1?_r=1&_t=ZS-9CRmhTGnLYC",
   facebook:  "https://www.facebook.com/share/1A9gQ7uvMw/?mibextid=wwXIfr",
   location:  "https://maps.app.goo.gl/89oJjT2ezEFjiN1w5?g_st=ipc",
-  instapay:  "",   // رابط إنستاباي — ضيفه هنا
+  instapay:  "https://ipn.eg/S/magdy.a.1968/instapay/6H6r0f",   // رابط إنستاباي — ضيفه هنا
   // أرقام الهاتف بصيغة دولية. تقدر تكتب رقم واحد أو أكتر:
   // phone: ["+201012345678", "+201112345678"]
   phone:     ["+201119009042", "+201100912121"]
